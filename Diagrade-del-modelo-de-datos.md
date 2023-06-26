@@ -1,0 +1,1 @@
+![Diagrama](https://showme.redstarplugin.com/d/kdi0WFUJ)
