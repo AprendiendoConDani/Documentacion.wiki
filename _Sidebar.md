@@ -1,6 +1,6 @@
+- [Bienvenidos al Proyecto SparklyTasks](Bienvenidos-al-Proyecto-SparklyTasks)
 - [Organigrama del proyecto](Organigrama-del-proyecto)
 - [Guía detallada de aprendizaje](Guía-detallada-de-aprendizaje)
-- [Bienvenidos al Proyecto SparklyTasks](Bienvenidos-al-Proyecto-SparklyTasks)
 - [Scrum y metodología Agile](Scrum-y-metodología-Agile)
 - [Bases de Datos Relacionales y PostgreSQL](Bases-de-Datos-Relacionales-y-PostgreSQL)
 - [Diagrama del modelo de datos](Diagrama-del-modelo-de-datos)
