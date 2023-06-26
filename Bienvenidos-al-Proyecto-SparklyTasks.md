@@ -46,6 +46,8 @@ roomID | Identificador único para la habitación (clave primaria).
 userID | Identificador del usuario que creó la habitación (clave foránea).
 name | Nombre de la habitación.
 
+![Diagrama](https://showme.redstarplugin.com/d/kdi0WFUJ)
+
 ## API
 
 SparklyTasks expondrá una serie de APIs que permitirán a los usuarios interactuar con la aplicación desde el frontend. Las APIs permitirán a los usuarios crear cuentas, iniciar sesión, crear tareas, asignar tareas, marcar tareas como completadas, y más.
