@@ -30,10 +30,10 @@ Campo | Descripción
 --- | ---
 taskID | Identificador único para la tarea (clave primaria).
 userID | Identificador del usuario que creó la tarea (clave foránea).
+roomID | Identificador único para la habitación (clave foránea).
 title | Título de la tarea.
 description | Descripción de la tarea.
 assignedTo | Persona a la que se le ha asignado la tarea.
-room | Habitación en la que se realizará la tarea.
 dueDate | Fecha y hora en que debe realizarse la tarea.
 status | Estado de la tarea (por ejemplo, pendiente, en progreso, completada).
 createdDate | Fecha en que se creó la tarea.
