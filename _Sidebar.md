@@ -1,7 +1,7 @@
 - [Bienvenidos al Proyecto SparklyTasks](Bienvenidos-al-Proyecto-SparklyTasks)
 - [Scrum y metodología Agile](Scrum-y-metodología-Agile)
 - [Bases de Datos Relacionales y PostgreSQL](Bases-de-Datos-Relacionales-y-PostgreSQL)
-- [Diagrama del modelo de datos](Diagrama del modelo de datos)
+- [Diagrama del modelo de datos](Diagrama-del-modelo-de-datos)
 - [Java y Spring Boot](Java-y-Spring-Boot)
 - [Node.js y npm en el Contexto de Angular](Node.js-y-npm-en-el-Contexto-de-Angular)
 - [Angular](Angular)
